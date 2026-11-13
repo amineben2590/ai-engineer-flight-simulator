@@ -1,0 +1,4 @@
+# Dossier des scénarios de simulation.
+# Chaque scénario vit dans son propre sous-dossier :
+# scenarios/<id>/scenario.yaml + scenarios/<id>/README.md (+ optionnel prompts/, seed/, tests/)
+# Voir CONTRIBUTING.md#ajouter-un-nouveau-scénario-de-simulation.

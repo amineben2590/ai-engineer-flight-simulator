@@ -1,0 +1,3 @@
+# Fichiers Docker Compose et définitions d'images.
+# Référence principale : docker/compose.yaml
+# Voir AGENTS.md section Docker / YAML pour les conventions.

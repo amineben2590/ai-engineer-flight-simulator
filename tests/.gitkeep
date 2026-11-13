@@ -1,0 +1,2 @@
+# Suite de tests pytest. Nommage : test_*.py ou *_test.py.
+# Voir AGENTS.md section "Comment exécuter les tests et le lint".

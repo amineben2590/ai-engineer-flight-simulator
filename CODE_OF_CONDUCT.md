@@ -34,7 +34,7 @@ Ce Code de conduite s'applique tant au sein des espaces du projet que dans les e
 
 ## Mise en application
 
-Les cas de comportement abusif, harcelant ou autrement inacceptable peuvent être signalés en contactant l'équipe du projet à l'adresse suivante : **[YOUR_EMAIL]**. Toutes les plaintes seront examinées et enquêtées rapidement et équitablement.
+Les cas de comportement abusif, harcelant ou autrement inacceptable peuvent être signalés en contactant l'équipe du projet à l'adresse suivante : **amine.benabderrahmane@gmail.com**. Toutes les plaintes seront examinées et enquêtées rapidement et équitablement.
 
 Tous les responsables du projet sont tenus de respecter la politique de confidentialité de tout rapporteur d'incident et de protéger la vie privée et la sécurité de l'auteur du rapport.
 

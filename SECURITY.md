@@ -15,7 +15,7 @@ Nous prenons la sécurité au sérieux. Si vous découvrez une vulnérabilité d
 
 ### Comment signaler
 
-Envoyez un e-mail à l'adresse suivante : **[YOUR_EMAIL]**
+Envoyez un e-mail à l'adresse suivante : **amine.benabderrahmane@gmail.com**
 
 Incluez autant que possible les informations suivantes :
 

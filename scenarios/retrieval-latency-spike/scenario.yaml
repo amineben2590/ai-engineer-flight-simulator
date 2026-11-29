@@ -1,0 +1,19 @@
+id: retrieval-latency-spike
+name: Latence anormale de la recherche documentaire
+description: >
+  Diagnostiquer une hausse de latence RAG sur une base vectorielle simulée,
+  puis confirmer le retour à la normale.
+version: 0.1.0
+services:
+  - vector-store
+  - model-gateway
+faults:
+  - type: latency
+    target: vector-store
+    delay_ms: 2000
+difficulty: intermediate
+estimated_minutes: 15
+tags:
+  - retrieval
+  - latency
+  - observability

@@ -1,0 +1,28 @@
+services:
+  vector-store:
+    image: python:3.12-slim
+    command: [python, /scenario/service.py, vector-store]
+    environment:
+      RETRIEVAL_DELAY_MS: "${RETRIEVAL_DELAY_MS:-2000}"
+    volumes:
+      - ./service.py:/scenario/service.py:ro
+    healthcheck:
+      test: [CMD, python, -c, "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=2)"]
+      interval: 2s
+      timeout: 3s
+      retries: 10
+  model-gateway:
+    image: python:3.12-slim
+    command: [python, /scenario/service.py, model-gateway]
+    volumes:
+      - ./service.py:/scenario/service.py:ro
+    depends_on:
+      vector-store:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${SIMULATOR_PORT:-18029}:8080"
+    healthcheck:
+      test: [CMD, python, -c, "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=2)"]
+      interval: 2s
+      timeout: 3s
+      retries: 10
